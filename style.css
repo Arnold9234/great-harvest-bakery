@@ -1,0 +1,95 @@
+/* ===== Reset and Basics ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff7e6;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #ffb74d; /* bold commercial orange */
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+nav a {
+  margin: 0 12px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 25px 15px;
+  text-align: center;
+}
+
+/* Hero / Order Button */
+.order-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #ff9800;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.order-btn:hover {
+  background-color: #fb8c00;
+}
+
+/* Bread Container */
+.bread-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.bread-item {
+  margin-bottom: 20px;
+}
+
+/* Placeholder for image */
+.image-placeholder {
+  width: 200px;
+  height: 150px;
+  background-color: #ffe0b2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #bf360c;
+  font-weight: bold;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  background-color: #ffb74d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
